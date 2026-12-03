@@ -24,7 +24,7 @@ impl PartialOrd for IDCount {
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let file = File::open("./input.txt")?;
+    let file = File::open("./src/input.txt")?;
     let reader = BufReader::new(file);
     let mut counter: HashMap<usize, usize> = HashMap::new();
     for line in reader.lines() {

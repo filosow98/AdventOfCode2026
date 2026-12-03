@@ -64,7 +64,7 @@ fn part2(path: &str) -> Result<(), Box<dyn std::error::Error>> {
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let input = "./input.txt";
+    let input = "./src/input.txt";
     part1(input)?;
     part2(input)?;
     Ok(())
